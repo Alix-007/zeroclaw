@@ -1,0 +1,19 @@
+Web revision 885771f01, Chrome 158.0.8127.36, Playwright, loopback fixture gateway
+PASS Tabs ↔ Split / starting pair: [birch, cedar] selected=cedar url=/agent/cedar transcripts=birch, cedar mounted=3
+PASS Tabs ↔ Split / Tabs: [cedar] selected=cedar url=/agent/cedar transcripts=cedar mounted=3
+PASS Tabs ↔ Split / back to Split: [birch, cedar] selected=cedar url=/agent/cedar transcripts=birch, cedar mounted=3
+PASS from left / starting pair: [apricot, birch] selected=birch url=/agent/birch transcripts=apricot, birch mounted=3
+PASS from left / select visible left: [apricot, birch] selected=apricot url=/agent/apricot transcripts=apricot, birch mounted=3
+PASS from left / select hidden cedar: [cedar, birch] selected=cedar url=/agent/cedar transcripts=cedar, birch mounted=3
+PASS from left / Tabs: [cedar] selected=cedar url=/agent/cedar transcripts=cedar mounted=3
+PASS from left / back to Split: [cedar, birch] selected=cedar url=/agent/cedar transcripts=cedar, birch mounted=3
+PASS from left / reload: [cedar, birch] selected=cedar url=/agent/cedar transcripts=cedar, birch mounted=3
+PASS from right / starting pair: [apricot, birch] selected=apricot url=/agent/apricot transcripts=apricot, birch mounted=3
+PASS from right / select visible right: [apricot, birch] selected=birch url=/agent/birch transcripts=apricot, birch mounted=3
+PASS from right / select hidden cedar: [apricot, cedar] selected=cedar url=/agent/cedar transcripts=apricot, cedar mounted=3
+PASS from right / Tabs: [cedar] selected=cedar url=/agent/cedar transcripts=cedar mounted=3
+PASS from right / back to Split: [apricot, cedar] selected=cedar url=/agent/cedar transcripts=apricot, cedar mounted=3
+PASS from right / reload: [apricot, cedar] selected=cedar url=/agent/cedar transcripts=apricot, cedar mounted=3
+PASS linked prompt / starting pair: [apricot, birch] selected=birch url=/agent/birch transcripts=apricot, birch mounted=3
+PASS linked prompt / prefill: birch received the draft; apricot and cedar stayed empty; q removed, fixture query retained
+Result: 0 failed browser checks

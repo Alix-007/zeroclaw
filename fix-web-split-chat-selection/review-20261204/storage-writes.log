@@ -1,0 +1,9 @@
+Web revision d1e02fd30, Chrome 158.0.8127.36, Playwright
+Starting pair apricot/birch, birch selected and cedar hidden
+Select hidden cedar: workspace writes=2, pairs=cedar/birch, cedar/birch
+exit 1
+
+Web revision 885771f01, Chrome 158.0.8127.36, Playwright
+Starting pair apricot/birch, birch selected and cedar hidden
+Select hidden cedar: workspace writes=1, pairs=apricot/cedar
+exit 0
